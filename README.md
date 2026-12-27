@@ -11,5 +11,10 @@ An early site-planning map for architects and contractors. It shows land height 
 - Rules: Kerala Municipality and Panchayat Building Rules 2019, as amended in October 2025
 - Town plans: Local Self Government Department, Kerala (linked, not copied)
 
+- Roads, places and buildings on the Hybrid and Map types: OpenFreeMap, OpenMapTiles, data from OpenStreetMap
+
+## Turn on HD photos
+Make a free ArcGIS Location Platform account, create an API key for basemaps, limit it to this website's address, and paste it into config.js. Without a key the map uses the free 10 m and 25 m photos.
+
 ## Run it
 It is a static site. Serve this folder with any web server, or turn on GitHub Pages for the main branch.
